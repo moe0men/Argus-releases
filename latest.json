@@ -1,9 +1,9 @@
 {
-    "version":  "1.2.0",
-    "versionCode":  3,
-    "url":  "https://github.com/moe0men/argus-releases/releases/download/v1.2.0/Argus-1.2.0.apk",
-    "sha256":  "86df42e7e5916e1f1d5283e4de12ccd6b5a981bcdc781e4390eba8d5f459dfa0",
-    "sizeBytes":  25289963,
-    "notes":  "Material 3 Expressive, переименование в Argus",
-    "publishedAt":  "2026-12-03T17:04:06Z"
+    "version":  "1.2.1",
+    "versionCode":  4,
+    "url":  "https://github.com/moe0men/argus-releases/releases/download/v1.2.1/Argus-1.2.1.apk",
+    "sha256":  "cc489ec056feb7adb25b5cb27141ebd34484cc3d3b7c3422c8a46691ab6fc7c1",
+    "sizeBytes":  25289967,
+    "notes":  "Закрытый глаз и заблокированный переключатель без роли",
+    "publishedAt":  "2026-12-03T17:15:06Z"
 }
