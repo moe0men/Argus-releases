@@ -1,9 +1,9 @@
 {
-  "version": "0.0.0",
-  "versionCode": 0,
-  "url": "",
-  "sha256": "",
-  "sizeBytes": 0,
-  "notes": "Плейсхолдер. Заполняется автоматически при выпуске релиза.",
-  "publishedAt": "1970-01-01T00:00:00Z"
+    "version":  "1.2.0",
+    "versionCode":  3,
+    "url":  "https://github.com/moe0men/argus-releases/releases/download/v1.2.0/Argus-1.2.0.apk",
+    "sha256":  "86df42e7e5916e1f1d5283e4de12ccd6b5a981bcdc781e4390eba8d5f459dfa0",
+    "sizeBytes":  25289963,
+    "notes":  "Material 3 Expressive, переименование в Argus",
+    "publishedAt":  "2026-12-03T17:04:06Z"
 }
