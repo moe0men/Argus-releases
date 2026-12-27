@@ -1,9 +1,9 @@
 {
-    "version":  "1.2.1",
-    "versionCode":  4,
-    "url":  "https://github.com/moe0men/argus-releases/releases/download/v1.2.1/Argus-1.2.1.apk",
-    "sha256":  "cc489ec056feb7adb25b5cb27141ebd34484cc3d3b7c3422c8a46691ab6fc7c1",
-    "sizeBytes":  25289967,
-    "notes":  "Закрытый глаз и заблокированный переключатель без роли",
-    "publishedAt":  "2026-12-03T17:15:06Z"
+    "version":  "1.2.2",
+    "versionCode":  5,
+    "url":  "https://github.com/moe0men/Argus-releases/releases/download/v1.2.2/Argus-1.2.2.apk",
+    "sha256":  "3baa02263d883c890000b5b92c5b5b62efbbd2205051f69a30bf8c3e2e697075",
+    "sizeBytes":  25273579,
+    "notes":  "Компактный экран: убрана пустая область сверху",
+    "publishedAt":  "2026-12-27T17:02:11Z"
 }
